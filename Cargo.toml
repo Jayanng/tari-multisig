@@ -1,0 +1,12 @@
+[package]
+name = "tari-multisig"
+version = "0.1.0"
+edition = "2024"
+license = "MIT"
+description = "Tari multisig Policy Records and CheckMultiSigVerify script construction with exact script-size accounting"
+
+[dependencies]
+blake2 = "0.11.0"
+curve25519-dalek = "5.1.0"
+tari_crypto = "0.24.1"
+tari_script = "6.2.0"
